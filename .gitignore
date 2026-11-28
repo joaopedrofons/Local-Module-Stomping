@@ -1,6 +1,15 @@
-﻿/.vs/
-/x64/
-/Debug/
-/Release/
+/.vs/
+# Saídas de build do Visual Studio em qualquer pasta
+x64/
+Debug/
+Release/
+*.obj
+*.pdb
+*.idb
+*.ilk
+*.iobj
+*.ipdb
+*.tlog
+*.exe
 *.user
 *.suo
